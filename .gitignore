@@ -1,0 +1,12 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+
+# Binaries
+minikube-linux-amd64
+
+# Misc
+*.log
+.terraform/
+minikube-linux-amd64
